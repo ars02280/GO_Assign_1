@@ -23,12 +23,18 @@ func MainMenu() {
 			var dep float64
 			fmt.Print("Enter deposit: ")
 			fmt.Scan(&dep)
-			acc.Deposit(dep)
+			err := acc.Deposit(dep)
+			if err != nil {
+				fmt.Println("Error:", err)
+			}
 		case 2:
 			var with float64
 			fmt.Print("Enter withdrawal: ")
 			fmt.Scan(&with)
-			acc.Withdraw(with)
+			err := acc.Withdraw(with)
+			if err != nil {
+				fmt.Println("Error:", err)
+			}
 		case 3:
 			fmt.Printf("Current balance: %.2f\n", acc.GetBalance())
 		case 4:
