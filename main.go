@@ -1,12 +1,11 @@
 package main
 
 import (
+	"assign_1/bank"
+	"assign_1/company"
 	"assign_1/library"
 	"assign_1/shapes"
 	"fmt"
-
-	//"assign_1/bank"
-	"assign_1/company"
 )
 
 func main() {
@@ -30,7 +29,7 @@ func main() {
 		case 3:
 			company.Run()
 		case 4:
-			bank.Run()
+			bank.MainMenu()
 		case 5:
 			return
 		default:
